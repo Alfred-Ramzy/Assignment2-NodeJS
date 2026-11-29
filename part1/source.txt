@@ -1,0 +1,2 @@
+Hello from source file
+this text will be copied to dest.txt
